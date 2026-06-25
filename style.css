@@ -1,0 +1,62 @@
+@font-face {
+    font-family: fnt1;
+    src: url(./fontes/KGBlankSpaceSolid.ttf);
+}
+@font-face {
+    font-family: fnt2;
+    src: url(./fontes/KGPerfectPenmanship.ttf);
+}
+@font-face {
+    font-family: fnt3;
+    src: url(./fontes/JAi_____.TTF);
+}
+body{
+    background-color: black;
+    font-family: fnt1;
+    color: white;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+#container{
+    text-align: center;
+    background-color: rgb(83, 83, 83);
+    padding: 30px 50px;
+    border-radius: 0.5cm;
+}
+#container input{
+    border: none;
+    border-radius: 0.3cm;
+    font-family: fnt3;
+}
+#container select{
+    border: none;
+    border-radius: 0.3cm;
+    font-family: fnt3;
+}
+#container button{
+    border: none;
+    border-radius: 0.3cm;
+    background-color: rgb(15, 15, 15);
+    color: white;
+    opacity: 50%;
+    font-family: fnt3;
+    cursor: pointer;
+}
+#container button:hover{
+    opacity: 100%;
+    transform: scale(1.1);
+    transition: 0.3s;
+    color: rgb(0, 255, 0);
+    background-color: rgb(46, 46, 46);
+}
+#container button:active{
+    background-color: rgb(15, 15, 15);
+    color: rgb(2, 148, 2);
+    transtion: 0.1s;
+}
+#result{
+    margin-top: 10px;
+    font-family: fnt2;
+}
