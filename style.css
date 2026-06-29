@@ -1,14 +1,14 @@
 @font-face {
     font-family: fnt1;
-    src: url(./fontes/KGBlankSpaceSolid.ttf);
+    src: url(KGBlankSpaceSolid.ttf);
 }
 @font-face {
     font-family: fnt2;
-    src: url(./fontes/KGPerfectPenmanship.ttf);
+    src: url(KGPerfectPenmanship.ttf);
 }
 @font-face {
     font-family: fnt3;
-    src: url(./fontes/JAi_____.TTF);
+    src: url(JAi_____.TTF);
 }
 body{
     background-color: black;
